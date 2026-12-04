@@ -1,4 +1,7 @@
-# emotion-classify
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="emotion-classify: facial emotion recognition in PyTorch, a CNN with a spatial transformer." src=".github/readme/hero-light.svg">
+</picture>
 
 Facial emotion recognition in PyTorch: a small CNN with a spatial transformer network (STN) that classifies 48×48 grayscale faces into 7 emotions, using a FER-style dataset.
 
